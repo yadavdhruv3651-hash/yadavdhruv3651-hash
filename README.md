@@ -1,119 +1,165 @@
+I want you to design and build an extraordinary, highly interactive GitHub profile README for me.
 
-<div align="center">
+**My identity**
+- Name: Dhruv
+- GitHub username: `yadavdhruv3651-hash`
+- Headline: Aspiring Software Engineer
+- Primary language: C++
+- Main interests: Data Structures & Algorithms, competitive programming, software development and building useful products.
+- Currently building: NotesHub, a study-notes sharing platform using Next.js, TypeScript and Supabase.
+- Theme preference: Cyan + Black.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:003B4A&height=200&section=header&text=DHruv&fontSize=65&fontColor=00E5FF&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descAlignY=55&descSize=18" width="100%" />
+## 1. Creative direction
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Dhruv+%F0%9F%91%8B;Aspiring+Software+Engineer;DSA+%7C+C%2B%2B+%7C+Problem+Solving;Building+Projects+%7C+Learning+Every+Day" />
+I DO NOT want a typical AI-generated developer portfolio.
 
-<br/>
+Avoid:
+- Generic hero sections.
+- Excessive badges and technology icons.
+- Generic motivational quotes.
+- Repetitive cards and grids.
+- Huge GitHub statistics panels.
+- Typical neon hacker templates.
+- Unnecessary animations just for decoration.
 
-<img src="https://komarev.com/ghpvc/?username=yadavdhruv3651-hash&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge" />
+I want something original, personal, experimental and thoughtfully designed.
 
-</div>
+Think of a combination of:
+- A developer's personal operating system.
+- An interactive digital workspace.
+- A minimal command-line environment.
+- An editorial-style personal journal.
 
----
+The result should feel handcrafted by a creative developer, not generated from a template.
 
-## ⚡ About Me
+## 2. Main concept: DH RUV OS
 
-```cpp
-class Developer {
-public:
-    string name = "Dhruv";
-    string role = "Aspiring Software Engineer";
-    string language = "C++";
+Build a personal digital environment where visitors feel like they are exploring my workspace.
 
-    vector<string> interests = {
-        "Data Structures & Algorithms",
-        "Problem Solving",
-        "Software Development",
-        "Building Projects"
-    };
+Possible elements:
 
-    string currentlyLearning = "Advanced DSA";
+**A. Boot sequence**
+- An elegant animated startup sequence.
+- A subtle loading animation.
+- A personal welcome message.
+- Smooth transition into the main interface.
 
-    void motto() {
-        cout << "Build. Break. Learn. Repeat.";
-    }
-};
-```
+**B. Interactive terminal**
+- A terminal with commands such as:
+  - `help`
+  - `about`
+  - `skills`
+  - `projects`
+  - `learning`
+  - `github`
+- Commands should reveal actual information.
+- Include keyboard interaction where supported.
 
-- 💻 Focused on Data Structures and Algorithms.
-- 🚀 Working towards becoming a Software Engineer.
-- 🧠 Improving problem-solving skills every day.
-- 🔭 Building projects and exploring new technologies.
+**C. Personal workspace**
+- A unique introduction.
+- My current interests and learning goals.
+- A small now-playing/current-focus style section, without fake activity.
+- A changelog showing how my skills and projects evolve.
 
----
+**D. Interactive project explorer**
+- Projects presented like folders in a file explorer.
+- Expandable project descriptions.
+- Technology stack and GitHub links.
+- Special attention to NotesHub.
+- Do not invent repository URLs or project achievements.
 
-## 🛠️ Tech Stack
+**E. Learning dashboard**
+- C++ and DSA progress.
+- LeetCode/problem-solving activity.
+- Current learning topics.
+- An editable weekly development log.
 
-<div align="center">
+**F. GitHub activity**
+- Live GitHub statistics.
+- Contribution graph.
+- Animated contribution snake.
+- Profile visitor counter.
+- Keep the statistics visually subtle and integrated into the interface.
 
-<img src="https://skillicons.dev/icons?i=cpp,c,js,html,css,react,nextjs,nodejs,tailwind,supabase,git,github,vscode&theme=dark" />
+## 3. Design system
 
-</div>
+- Background: near-black.
+- Primary accent: cyan/turquoise.
+- Typography: refined monospace combined with clean modern typography.
+- Thin borders and carefully controlled spacing.
+- Subtle hover effects.
+- Smooth transitions.
+- Beautiful micro-interactions.
+- No excessive glow.
+- Strong visual hierarchy.
+- Excellent desktop and mobile experience.
 
----
+Make the interface visually memorable without sacrificing readability.
 
-## 📊 GitHub Statistics
+## 4. Important technical distinction
 
-<div align="center">
+First determine which features can genuinely work inside a GitHub Profile README.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=yadavdhruv3651-hash&show_icons=true&theme=transparent&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&bg_color=000000&hide_border=true&include_all_commits=true" />
+GitHub README files do not support arbitrary JavaScript, custom event handlers, draggable windows or application state.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yadavdhruv3651-hash&layout=compact&theme=transparent&title_color=00E5FF&text_color=FFFFFF&bg_color=000000&hide_border=true" />
+Therefore, I want TWO deliverables:
 
-<br/>
+**Deliverable 1 — GitHub Profile README**
+- Fully compatible Markdown.
+- HTML only where GitHub supports it.
+- Expandable sections using `<details>` and `<summary>`.
+- Animated SVGs and externally hosted statistics where appropriate.
+- GitHub Actions workflow for contribution snake.
+- All links must work.
+- No fake interactions.
 
-<img src="https://streak-stats.demolab.com?user=yadavdhruv3651-hash&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" width="70%" />
+**Deliverable 2 — Full interactive portfolio website**
+- A genuinely interactive DH RUV OS experience.
+- Clickable windows and folders.
+- Working terminal commands.
+- Keyboard shortcuts.
+- Responsive layout.
+- Smooth animations.
+- Interactive project explorer.
+- A link to this website from my GitHub README.
 
-</div>
+Suggested stack:
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion or Motion
+- Lucide icons
 
----
+Use the simplest reliable architecture.
 
-## 📈 Contribution Activity
+## 5. Quality requirements
 
-<div align="center">
+- Do not produce a generic template.
+- Do not invent personal information.
+- Do not invent GitHub statistics.
+- Do not use fake project links.
+- Do not create non-functional buttons.
+- Keep the code maintainable.
+- Optimize loading performance.
+- Respect accessibility and reduced-motion preferences.
+- Make mobile navigation genuinely usable.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yadavdhruv3651-hash&bg_color=000000&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+## 6. How I want you to work
 
-</div>
+I am a beginner at some parts of web development, so guide me step by step.
 
----
+Start by presenting:
+1. Your original creative concept.
+2. A visual description of the proposed interface.
+3. The project architecture.
+4. The complete GitHub README.
+5. The GitHub Actions configuration.
+6. The website folder structure.
+7. Complete source code with exact file paths.
+8. Installation and deployment instructions.
 
-## 🐍 Contribution Snake
+Do not skip code or provide incomplete placeholders where working implementations are possible.
 
-<div align="center">
+If you need information about my actual projects, ask me rather than inventing it.
 
-<img src="https://raw.githubusercontent.com/yadavdhruv3651-hash/yadavdhruv3651-hash/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/yadavdhruv3651-hash">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yadavdhruv3651-hash&repo=REPLACE_WITH_PROJECT_1&theme=transparent&title_color=00E5FF&text_color=FFFFFF&bg_color=000000&hide_border=true" />
-</a>
-
-<a href="https://github.com/yadavdhruv3651-hash">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yadavdhruv3651-hash&repo=REPLACE_WITH_PROJECT_2&theme=transparent&title_color=00E5FF&text_color=FFFFFF&bg_color=000000&hide_border=true" />
-</a>
-
-</div>
-
----
-
-## 🎯 My Developer Philosophy
-
-<div align="center">
-
-### "Consistency beats intensity."
-
-**BUILD • LEARN • IMPROVE • REPEAT**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B4A,100:000000&height=120&section=footer" width="100%" />
-
-</div>
+**Final objective:** When someone visits my GitHub profile, they should encounter something distinctive and memorable. It should feel like entering a developer's personal digital world, not looking at another collection of GitHub badges.
