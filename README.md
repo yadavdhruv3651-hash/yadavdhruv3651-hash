@@ -32,6 +32,19 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
+<div align="center">
+
+  <h2>CONTRIBUTION ACTIVITY</h2>
+
+  <img
+    src="https://raw.githubusercontent.com/yadavdhruv3651-hash/yadavdhruv3651-hash/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
+
+</div>
+
+
 ## 01 / THE PERSON BEHIND THE CODE
 
 I'm an IT undergraduate interested in understanding how software works, solving challenging problems and building things that are actually useful.
